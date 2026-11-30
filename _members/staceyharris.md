@@ -1,5 +1,5 @@
 ---
-name: Stacey Harris
+name: Stacey-Jane Harris
 image: images/stacey.jpg
 role: undergrad
 affiliation: MacEwan University
