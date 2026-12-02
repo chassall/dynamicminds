@@ -1,3 +1,10 @@
+---
+title: Manual
+nav:
+  order: 4
+  tooltip: Lab manual
+---
+
 # Dynamic Minds Laboratory Manual
 
 **Department of Psychology, MacEwan University**
