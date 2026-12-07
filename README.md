@@ -1,4 +1,4 @@
-Visit **[www.dynamicmindslab.com](http://www.dynamicmindslab.com)** 🚀
+Visit **[www.cameronhassall.com/dynamicminds](http://www.cameronhassall.com/dynamicminds)** 🚀
 
 
   ![on-push](../../actions/workflows/on-push.yaml/badge.svg)
