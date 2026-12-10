@@ -16,7 +16,7 @@ Meet the team! MacEwan is an undergraduate-only university, and our lab comprise
 
 ## Lab Alumni
 Ela Trivino, BSc\
-Jared Girard, BSc\
+Jared Girard, BA\
 Abby Oloriz, BSc (Resource Specialist, Psychologists' Association of Alberta)\
 Daniel Platt, BSc\
 Malcolm Nielsen, BSc (MSc Student in Computing Science, University of Alberta)\
