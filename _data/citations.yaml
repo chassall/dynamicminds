@@ -1,5 +1,16 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.64898/2026.12.01.770576
+  title: The Neural Basis of Medical Decision-Making
+  authors:
+  - Ela Trivino
+  - Cameron D Hassall
+  publisher: openRxiv
+  date: '2026-12-07'
+  link: https://doi.org/hcw23x
+  orcid: 0000-0001-9283-2813
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1111/psyp.70370
   title: Song Familiarity Relies on Evidence Accumulation
   authors:
